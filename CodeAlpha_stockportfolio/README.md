@@ -89,14 +89,8 @@ Interactive pie chart showing:
 ```text
 Stock-Portfolio-Tracker/
 │
-├── stock_portfolio_tracker.py
-├── portfolio.csv
-├── portfolio_report_YYYYMMDD_HHMMSS.txt
+├── stock.py
 ├── README.md
-└── screenshots/
-    ├── dashboard.png
-    ├── pie_chart.png
-    └── portfolio_table.png
 ```
 
 ---
@@ -279,7 +273,7 @@ This project is licensed under the MIT License.
 ---
 
 ## 👨‍💻 Author
- **pavish**
+ pavish 
 Developed using Python, Tkinter, and Matplotlib.
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
